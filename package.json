@@ -1,0 +1,30 @@
+{
+  "name": "bertui-continue",
+  "version": "0.1.0",
+  "description": "Sequence animations using bertui-animate classes. One function, zero config.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "bun build src/index.js --outdir dist --target browser --format esm --minify",
+    "dev": "bun build src/index.js --outdir dist --target browser --format esm --watch",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "bertui",
+    "animation",
+    "sequence",
+    "choreography",
+    "css-animations"
+  ],
+  "author": "Pease Ernest",
+  "license": "MIT",
+  "peerDependencies": {
+    "bertui-animate": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BunElysiaReact/bertui-continue.git"
+  }
+}
